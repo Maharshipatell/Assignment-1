@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2025-10-20T21:54:11.265922Z",
+    "type": "session_key_received",
+    "from": "Joe",
+    "to": "John",
+    "ciphertext": "b2boMmfjcW3RHU+r4Gxbkt1sQ3d5IAR9Rh1BMUeERQTgWXck+NGG50/Pa6+b3/ERzRjuhxfPrDMRBwrRfMlmpe18wjKWxNGDVxG0MkSutgFqSgiGW1WOayboSGBW0vaQyHqonzajuAnKcyfT0W+YgmkNUXe0QlNE4t2Ly1mjzuVFQOIi6tMb9HK0HqnaGNLj8MCRoolgn+LgXyYv4B0HrVhTvDlUZ/na6spIFEeSGPMU3MH7ZiAHM0S5MrPi43JGtiYerc8MQwkIvW64Aq6bQVbiMuOvdyD0rfd/FZFbnWPYbu8AHL+hPZ1O2LEEP1O0utU6h0LzIZqX+tz6zX2K2w==",
+    "plaintext": "<session key stored>"
+  },
+  {
+    "timestamp": "2025-10-20T21:54:24.963513Z",
+    "type": "message_received",
+    "from": "Joe",
+    "to": "John",
+    "ciphertext": "se+h7oNaYOxI8Cv2yM2LlV+02VpacxfmEl5zkq6q6mj+/Ang8e5PGg6wD+K52YMwPSMO9Q==",
+    "plaintext": "Hello John, How are you?"
+  }
+]
